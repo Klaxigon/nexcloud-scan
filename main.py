@@ -4,8 +4,8 @@ import shutil
 from datetime import datetime
 from pathlib import Path
 
-TARGET = "https://cloud.wit.gmbh"
-DOMAIN = "cloud.wit.gmbh"
+TARGET = ""
+DOMAIN = ""
 
 BASE = Path("results") / datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
 BASE.mkdir(parents=True, exist_ok=True)
