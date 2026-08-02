@@ -6,8 +6,8 @@ from datetime import datetime
 from pathlib import Path
 from typing import List, Optional
 
-TARGET = "https://brillant-cleaning.de/"
-DOMAIN = "brillant-cleaning.de"          # Besser ohne Leerzeichen
+TARGET = ""
+DOMAIN = ""    
 BASE = Path("results") / datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
 BASE.mkdir(parents=True, exist_ok=True)
 
